@@ -18,6 +18,8 @@
 
 ### Essays, podcasts, & media
 
+-   [The Future of Animal Advocacy: Cage-Free, Meat-Free, AI, PLF & More.](https://podcasts.apple.com/us/podcast/the-future-of-animal-advocacy-cage-free-meat-free-ai-plf-more/id1696354695?i=1000806340930) *The Vegan Report*, with Rayane Laddi, December 8, 2026.
+
 -   [When it comes to CAFOs, there are no win-wins: Except for eating fewer animals.](https://issuu.com/18621/docs/the_bulletin_food_is_medicine_-_2026_q3) *The Bulletin* (Santa Clara County Medical Association), "Food Is Medicine" issue, Third Quarter 2026, pp. 38–39.
 
 -   [A Rigorous Look at Behavioral Nudges in Plant-Based Food Systems Change: What Works, What's Next.](https://www.youtube.com/watch?v=9hozYKqvDZg) Better Food Foundation webinar, hosted by Jennifer Channin, March 13, 2026.
