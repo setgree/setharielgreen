@@ -20,3 +20,8 @@ HUGO_ENV = 'production'
 from = "/date-me"
 to = "https://docs.google.com/document/d/1zyQGt7hMgV3iKj8vKlPMgS1ese2L3-ACGZixJAT0re0/edit?tab=t.0#heading=h.jltiiz4j3x0l"
 status = 301
+
+[[redirects]]
+from = "/dateme"
+to = "https://docs.google.com/document/d/1zyQGt7hMgV3iKj8vKlPMgS1ese2L3-ACGZixJAT0re0/edit?tab=t.0#heading=h.jltiiz4j3x0l"
+status = 301
