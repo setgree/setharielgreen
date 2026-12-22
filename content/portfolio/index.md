@@ -14,6 +14,8 @@
 
 ### Working papers & preprints
 
+-   [No evidence of rebound effects or reactance after a meat-free buffet lunch](/papers/rebound.pdf) | [Replication Package](https://github.com/setgree/veg-rebound) with Natalia Lawrence, Ella Myers, and Cassandra Lowe (2026). *PsyArXiv* preprint.
+
 -   [Five Observations on Five Years of Contact Hypothesis Research](/papers/five-observations.pdf) (2024). *SocArXiv* preprint.
 
 ### Essays, podcasts, & media
