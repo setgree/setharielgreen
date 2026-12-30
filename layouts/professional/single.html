@@ -1,33 +1,6 @@
 {{ partial "header.html" . }}
 
-<style>
-  .content { max-width: 1120px; font-size: 16px; line-height: 1.6; }
-  .cv-top { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 0 60px; }
-  .cv-photo { display: block; width: 100%; border-radius: 10px; }
-  .cv h1 { font-size: 44px; line-height: 1.2; margin: 0 0 8px; }
-  .cv h2 { font-size: 23px; line-height: 1.35; font-weight: normal; margin: 0 0 6px; }
-  .cv h3 { font-size: 18px; margin: 32px 0 10px; padding-bottom: 4px; border-bottom: 1px solid #ddd; }
-  .cv p { margin: 0 0 14px; }
-  .cv ul { margin: 0; padding-left: 18px; }
-  .cv li { margin-bottom: 8px; }
-  .cv .article-content a, .cv a { border-bottom-width: 2px; box-shadow: none; }
-  .cv-card { background: #f5f5f5; border-radius: 10px; padding: 20px 24px; margin-top: 24px; }
-  .cv-card h3, .cv-panel h3 { margin-top: 0; }
-  .cv-panel { background: #f5f5f5; border-radius: 10px; padding: 32px 36px; margin-top: 44px;
-              display: grid; grid-template-columns: 1fr 1fr; gap: 0 50px; }
-  .cv dl { display: grid; grid-template-columns: 125px minmax(0, 1fr); gap: 8px 12px; margin: 0; }
-  .cv dt { color: #666; white-space: nowrap; }
-  .cv dd { margin: 0; }
-  @media (max-width: 800px) {
-    .cv-top, .cv-panel { grid-template-columns: minmax(0, 1fr); }
-    /* phone order: photo, name and bio, then the sidebar cards */
-    .cv-top aside { display: contents; }
-    .cv-main { order: 1; margin-top: 28px; }
-    .cv-card { order: 2; }
-    .cv-panel { padding: 24px; gap: 28px 0; }
-    .cv h1 { font-size: 34px; }
-  }
-</style>
+{{ partial "cv_style.html" . }}
 
 <main class="content" role="main">
   <article class="article cv">

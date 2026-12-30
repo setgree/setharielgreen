@@ -1,3 +1,6 @@
+<div class="cv-cols">
+<div>
+
 ### Peer-reviewed articles
 
 -   [Meaningfully reducing consumption of meat and animal products is an unsolved problem: A meta-analysis](/papers/map-reduction.pdf) | [Replication Package](https://doi.org/10.24433/CO.6020578.v2) with Benny Smith and Maya Mathur (2026). *Appetite* 216.
@@ -11,6 +14,9 @@
 -   [Computational Reproducibility via Containers in Psychology](https://conferences.lnu.se/index.php/metapsychology/article/view/892) with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology* 3.
 
 -   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25) | [Replication Package](https://doi.org/10.24433/CO.4024382.v7) with Elizabeth Levy Paluck and Donald P. Green (2019). *Behavioural Public Policy* 3(2): 129–158.
+
+</div>
+<div>
 
 ### Working papers & preprints
 
@@ -30,34 +36,50 @@
 
 -   [The Vegan Persuasion Problem: What Actually Works to End Animal Consumption?](https://www.ourhenhouse.org/ep873/) *Our Hen House*, Ep. 873, with Benny Smith, November 21, 2025.
 
+</div>
+</div>
+
+<div class="cv-panel">
+<div>
+
 ### Presentations & talks
 
-I have presented my work at my [lab's seminar series](https://www.youtube.com/watch?v=oW2dZmUCVQU) at Stanford (June 2024), [RECAP](https://www.recapresearch.org/)'s monthly calls (September 2024, December 2025), the [Reducetarian Summit](https://www.reducetarian.org/summit-2025) in Atlanta (October 2025), the [NEST online seminar](https://www.linkedin.com/posts/leonie-carolin-peiffer_nest-activity-7429049450410450944-gT4c) (March 2026), the [Food 4 Thought Innovations Festival](https://www.food4thoughtinnovations.org/stanford-festival) at Stanford (April 2026), the [AVA Summit](https://substack.com/@setharielgreen/note/c-259121467) (May 2026), the [Reducetarian Summit](https://www.reducetarian.org/summit-2026) in Raleigh (October 2026; [slides](https://github.com/setgree/presentations/tree/main/Reducetarian%20Summit%202026)), and the [Plant Food System Summit](https://foodsystemsummit.org/) in Berlin (November 2026; [slides](https://github.com/setgree/presentations/tree/main/plant-food-system-summit-berlin-2026)). My presentation slides are generally available [here](https://github.com/setgree/presentations).
+I have presented my work at
+
+-   my [lab's seminar series](https://www.youtube.com/watch?v=oW2dZmUCVQU) at Stanford (June 2024)
+-   [RECAP](https://www.recapresearch.org/)'s monthly calls (September 2024, December 2025)
+-   the [Reducetarian Summit](https://www.reducetarian.org/summit-2025) in Atlanta (October 2025)
+-   the [NEST online seminar](https://www.linkedin.com/posts/leonie-carolin-peiffer_nest-activity-7429049450410450944-gT4c) (March 2026)
+-   the [Food 4 Thought Innovations Festival](https://www.food4thoughtinnovations.org/stanford-festival) at Stanford (April 2026)
+-   the [AVA Summit](https://substack.com/@setharielgreen/note/c-259121467) (May 2026)
+-   the [Reducetarian Summit](https://www.reducetarian.org/summit-2026) in Raleigh (October 2026; [slides](https://github.com/setgree/presentations/tree/main/Reducetarian%20Summit%202026))
+-   the [Plant Food System Summit](https://foodsystemsummit.org/) in Berlin (November 2026; [slides](https://github.com/setgree/presentations/tree/main/plant-food-system-summit-berlin-2026))
+
+My presentation slides are generally available [here](https://github.com/setgree/presentations).
+
+</div>
+<div>
 
 ### Media mentions
 
 My work has been covered in [Vox](https://www.vox.com/future-perfect/417717/meat-reduction-vegetarian-research), [Green Queen Media](https://www.greenqueen.com.hk/plant-based-vegan-menu-options-choice-architecture-meat-chipotle/), [Psychology Today](https://www.psychologytoday.com/us/blog/animals-and-us/202603/is-it-harder-to-cut-back-on-meat-than-to-quit-smoking), the [PHAIR blog](https://phairsociety.org/2026/04/29/reducing-meat-consumption-an-unsolved-problem/), [Sentient Media](https://sentientmedia.org/can-nudges-towards-plant-based-stick/), and [Faunalytics](https://faunalytics.org/convincing-people-to-stop-eating-meat-isnt-easy/). I was also interviewed by Marina Bolotnikova for Vox's [Where did all the vegan restaurants go?](https://www.vox.com/the-highlight/503739/vegan-restaurants-closing-animal-rights) (October 2026). (The [contact meta](https://doi.org/10.1017/bpp.2018.25) has been mentioned [many times](https://cambridge.altmetric.com/details/70248650/news).)
 
+</div>
+</div>
+
+<div class="cv-cols">
+<div>
+
 ### EA Forum posts
 
 Favorite posts: [Adding a plant-based option (or two) doesn't change behavior](https://forum.effectivealtruism.org/posts/sXQrBxHuBxyxdkMp3/research-report-adding-a-plant-based-option-or-two-doesn-t), [Meaningfully reducing meat consumption is an unsolved problem](https://forum.effectivealtruism.org/posts/i5wnzz4uAgeF3ZRc5/meaningfully-reducing-meat-consumption-is-an-unsolved), [Sexual violence prevention programs change ideas, not behaviors](https://forum.effectivealtruism.org/posts/uWh8N5DtbSLsuuTzL/sexual-violence-prevention-programs-change-ideas-not), and [My circuitous, undirected path to an EA job](https://forum.effectivealtruism.org/posts/ekbCzxh2SfA64GrxD/my-circuitous-undirected-path-to-an-ea-job) (full list on my [EA Forum profile](https://forum.effectivealtruism.org/users/seth-ariel-green?from=post_header)).
 
-### Content marketing, documentation, & market research
-
-#### Animal welfare & food systems
-
--   [Regression to the Meat](https://regressiontothemeat.substack.com) is my newsletter about research to reduce meat consumption. My personal favorites: [Scaled up, I expect defaults to reduce meat consumption by ~1-2 pp](https://regressiontothemeat.substack.com/p/scaled-up-i-expect-defaults-to-reduce), [Burdens of proof for dynamic norms interventions](https://regressiontothemeat.substack.com/p/burdens-of-proof-for-dynamic-norms), and [Eating vegetarian is not like voting](https://regressiontothemeat.substack.com/p/eating-vegetarian-is-not-like-voting).
-
-#### Everything else
-
--   For [Glo Foundation](https://www.glodollar.org/), I published [thought](https://web.archive.org/web/20240221111740/https://www.glodollar.org/articles/glo-zero-poverty-and-the-sdgs) [leadership](https://web.archive.org/web/20240221120127/https://www.glodollar.org/articles/why-glo-foundation-donates-to-givedirectly), [product](https://www.glodollar.org/articles/treasuries) [explanations](https://web.archive.org/web/20240221120343/https://www.glodollar.org/articles/givedirectly), [quarterly](https://web.archive.org/web/20231003014334/https://www.glodollar.org/articles/glo-q1-2023-update) [updates](https://web.archive.org/web/20250209045911/https://www.glodollar.org/articles/glo-q2-2023-update), information for [job](https://www.glodollar.org/articles/how-we-work-at-glo) [applicants](https://www.glodollar.org/articles/how-to-make-your-job-application-to-glo-stand-out), [general purpose marketing](https://web.archive.org/web/20231129055038/https://www.glodollar.org/articles/embedded-philanthropy), occasional social media threads and stand-alone posts, and content for [external](https://discuss.octant.app/t/glo-dollar-a-fiat-backed-stablecoin-embedded-with-philanthropy/51) [forums](https://forum.effectivealtruism.org/posts/EAiwxZN4Jiyup8d9G/glo-dollar-an-ethical-stablecoin-model-potential-impact-and). I also [recorded](https://open.spotify.com/episode/67sgAVvKCVnot4yrvs40az?si=16344f2dc1a948a9&nd=1) [some](https://www.cryptoaltruism.org/blog/crypto-altruism-podcast-episode-127-glo-and-the-life-you-can-save-how-blockchain-can-help-alleviate-extreme-poverty) [podcasts](https://podcasters.spotify.com/pod/show/watotocoding/episodes/Glo-Dollar---A-solution-to-extreme-poverty-e21m51q).
--   For [Code Ocean](https://codeocean.com/), I co-authored the [white paper](https://open.lnu.se/index.php/metapsychology/article/view/892), [wrote](https://medium.com/codeocean/two-welcome-innovations-in-liu-and-salganik-2019-successes-and-struggles-with-computational-b4ef1a4311f2) [for](https://medium.com/codeocean/five-reproducibility-lessons-from-a-year-of-reviewing-compute-capsules-de71729ebd8a) [the](https://medium.com/codeocean/nature-journals-pilot-with-code-ocean-a-developer-advocate-s-perspective-d1f9f35f896e) [company](https://medium.com/codeocean/multiple-languages-in-a-single-compute-capsule-e71719e448ab) [blog](https://medium.com/codeocean/stata-on-code-ocean-the-case-of-meta-ado-ac9c32be338a), guest wrote for a [partner's blog](https://www.cambridge.org/core/blog/2018/12/21/public-and-private-benefits-to-practicing-open-science/), occasionally [social](https://twitter.com/CodeOceanHQ/status/989193597294665729) [media](https://twitter.com/CodeOceanHQ/status/1024382224844632064) content, and about half of Code Ocean's [help pages](https://help.codeocean.com/en/). I also presented Code Ocean at conferences, e.g. [JupyterDay in the Triangle](https://twitter.com/GinnyGhezzo/status/1062409577101172736/photo/1) at UNC in 2018. (One person [said I was good](https://twitter.com/KLA2010/status/912389868730372097)!)
--   I've contributed to the Ethereum Foundation's developer docs: [6619](https://github.com/ethereum/ethereum-org-website/pull/6619), [6651](https://github.com/ethereum/ethereum-org-website/pull/6651), [7759](https://github.com/ethereum/ethereum-org-website/pull/7759), [10741](https://github.com/ethereum/ethereum-org-website/pull/10741), [10756](https://github.com/ethereum/ethereum-org-website/pull/10756), [12390](https://github.com/ethereum/ethereum-org-website/pull/12390), and [12938](https://github.com/ethereum/ethereum-org-website/pull/12938).
-<!-- For [IMA Financial Group](https://imacorp.com/), I contributed to [a](https://imacorp.com/wp-content/uploads/2022/03/Q4_MIF_Cannabis_032222.pdf) [few](https://imacorp.com/wp-content/uploads/2022/01/Q4_MiF_Hospitality_012622.pdf) [different](https://imacorp.com/wp-content/uploads/2021/12/Q3_MIF_Real-Estate_122221.pdf) [reports](https://imacorp.com/insights-alerts-trends/hr-benefits-iats/hr-benefits-iats-april-06/). (links dead, omitting for now) -->
-
 ### Software
 
 -   An [R package](https://github.com/setgree/PaluckMetaSOP) on the [Paluck Lab's](https://psych.princeton.edu/people/elizabeth-levy-paluck) approach to meta-analysis.
+
+</div>
+<div>
 
 ### Politics, cultural, & personal
 
@@ -68,3 +90,28 @@ Favorite posts: [Adding a plant-based option (or two) doesn't change behavior](h
 -   I prepared research briefs for Evidence in Governance and Politics ([6](https://egap.org/resource/brief-06-voter-benchmarks-in-developing-countries/), [12](https://egap.org/resource/brief-12-attitudes-towards-immigrants-among-boston-area-commuters/), [15](https://egap.org/resource/brief-15-is-it-the-cash-or-condition-in-malawi/), [20](https://egap.org/resource/brief-20-is-vote-buying-effective/), [23](https://egap.org/resource/brief-23-discrimination-in-everyday-behavior/), [34](https://egap.org/resource/brief-34-violent-conflict-and-behavior-in-burundi/), [36](https://egap.org/resource/brief-36-face-to-face-interviews-cognitive-skill-and-non-response/), [37](https://egap.org/resource/brief-37-voter-and-candidate-response-to-political-debates/), [38](https://egap.org/resource/brief-38-diminishing-the-effectiveness-of-vote-buying-through-voter-education/), and [39](https://egap.org/resource/brief-39-attitudes-towards-risk-and-illegal-behavior/)).
 
 -   I also researched effective anti-corruption NGOs for [Founders Pledge](https://www.founderspledge.com/).
+
+</div>
+</div>
+
+### Content marketing, documentation, & market research
+
+<div class="cv-cols">
+<div>
+
+#### Animal welfare & food systems
+
+-   [Regression to the Meat](https://regressiontothemeat.substack.com) is my newsletter about research to reduce meat consumption. My personal favorites: [Scaled up, I expect defaults to reduce meat consumption by ~1-2 pp](https://regressiontothemeat.substack.com/p/scaled-up-i-expect-defaults-to-reduce), [Burdens of proof for dynamic norms interventions](https://regressiontothemeat.substack.com/p/burdens-of-proof-for-dynamic-norms), and [Eating vegetarian is not like voting](https://regressiontothemeat.substack.com/p/eating-vegetarian-is-not-like-voting).
+
+</div>
+<div>
+
+#### Everything else
+
+-   For [Glo Foundation](https://www.glodollar.org/), I published [thought](https://web.archive.org/web/20240221111740/https://www.glodollar.org/articles/glo-zero-poverty-and-the-sdgs) [leadership](https://web.archive.org/web/20240221120127/https://www.glodollar.org/articles/why-glo-foundation-donates-to-givedirectly), [product](https://www.glodollar.org/articles/treasuries) [explanations](https://web.archive.org/web/20240221120343/https://www.glodollar.org/articles/givedirectly), [quarterly](https://web.archive.org/web/20231003014334/https://www.glodollar.org/articles/glo-q1-2023-update) [updates](https://web.archive.org/web/20250209045911/https://www.glodollar.org/articles/glo-q2-2023-update), information for [job](https://www.glodollar.org/articles/how-we-work-at-glo) [applicants](https://www.glodollar.org/articles/how-to-make-your-job-application-to-glo-stand-out), [general purpose marketing](https://web.archive.org/web/20231129055038/https://www.glodollar.org/articles/embedded-philanthropy), occasional social media threads and stand-alone posts, and content for [external](https://discuss.octant.app/t/glo-dollar-a-fiat-backed-stablecoin-embedded-with-philanthropy/51) [forums](https://forum.effectivealtruism.org/posts/EAiwxZN4Jiyup8d9G/glo-dollar-an-ethical-stablecoin-model-potential-impact-and). I also [recorded](https://open.spotify.com/episode/67sgAVvKCVnot4yrvs40az?si=16344f2dc1a948a9&nd=1) [some](https://www.cryptoaltruism.org/blog/crypto-altruism-podcast-episode-127-glo-and-the-life-you-can-save-how-blockchain-can-help-alleviate-extreme-poverty) [podcasts](https://podcasters.spotify.com/pod/show/watotocoding/episodes/Glo-Dollar---A-solution-to-extreme-poverty-e21m51q).
+-   For [Code Ocean](https://codeocean.com/), I co-authored the [white paper](https://open.lnu.se/index.php/metapsychology/article/view/892), [wrote](https://medium.com/codeocean/two-welcome-innovations-in-liu-and-salganik-2019-successes-and-struggles-with-computational-b4ef1a4311f2) [for](https://medium.com/codeocean/five-reproducibility-lessons-from-a-year-of-reviewing-compute-capsules-de71729ebd8a) [the](https://medium.com/codeocean/nature-journals-pilot-with-code-ocean-a-developer-advocate-s-perspective-d1f9f35f896e) [company](https://medium.com/codeocean/multiple-languages-in-a-single-compute-capsule-e71719e448ab) [blog](https://medium.com/codeocean/stata-on-code-ocean-the-case-of-meta-ado-ac9c32be338a), guest wrote for a [partner's blog](https://www.cambridge.org/core/blog/2018/12/21/public-and-private-benefits-to-practicing-open-science/), occasionally [social](https://twitter.com/CodeOceanHQ/status/989193597294665729) [media](https://twitter.com/CodeOceanHQ/status/1024382224844632064) content, and about half of Code Ocean's [help pages](https://help.codeocean.com/en/). I also presented Code Ocean at conferences, e.g. [JupyterDay in the Triangle](https://twitter.com/GinnyGhezzo/status/1062409577101172736/photo/1) at UNC in 2018. (One person [said I was good](https://twitter.com/KLA2010/status/912389868730372097)!)
+-   I've contributed to the Ethereum Foundation's developer docs: [6619](https://github.com/ethereum/ethereum-org-website/pull/6619), [6651](https://github.com/ethereum/ethereum-org-website/pull/6651), [7759](https://github.com/ethereum/ethereum-org-website/pull/7759), [10741](https://github.com/ethereum/ethereum-org-website/pull/10741), [10756](https://github.com/ethereum/ethereum-org-website/pull/10756), [12390](https://github.com/ethereum/ethereum-org-website/pull/12390), and [12938](https://github.com/ethereum/ethereum-org-website/pull/12938).
+<!-- For [IMA Financial Group](https://imacorp.com/), I contributed to [a](https://imacorp.com/wp-content/uploads/2022/03/Q4_MIF_Cannabis_032222.pdf) [few](https://imacorp.com/wp-content/uploads/2022/01/Q4_MiF_Hospitality_012622.pdf) [different](https://imacorp.com/wp-content/uploads/2021/12/Q3_MIF_Real-Estate_122221.pdf) [reports](https://imacorp.com/insights-alerts-trends/hr-benefits-iats/hr-benefits-iats-april-06/). (links dead, omitting for now) -->
+
+</div>
+</div>
