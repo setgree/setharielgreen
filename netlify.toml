@@ -3,7 +3,7 @@ command = 'hugo'
 publish = 'public'
 
 [build.environment]
-HUGO_VERSION = '0.169.0'
+HUGO_VERSION = '0.172.2'
 
 [context]
 [context.branch-deploy]
