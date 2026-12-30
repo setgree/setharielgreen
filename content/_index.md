@@ -7,7 +7,7 @@ description: "Seth Ariel Green is a research scientist at Stanford's Humane and 
 <aside>
 
 <img class="cv-photo bio-pro" src="/_index_files/homepage-photos/panel-face.png" alt="Seth Ariel Green speaking into a microphone on a panel at the Reducetarian Summit" />
-<img class="cv-photo bio-fun" src="/_index_files/homepage-photos/seth-fun-collage.jpg" alt="Photos of Seth lounging in a park, rafting, climbing, and hiking" />
+<img class="cv-photo bio-fun" src="/_index_files/homepage-photos/seth-fun-collage.jpg" alt="Photos of Seth lounging in a park, hiking, and climbing" />
 
 <div class="cv-card">
 
