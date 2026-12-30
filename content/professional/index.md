@@ -48,13 +48,13 @@ B.A. in Political Science with High Honors, Swarthmore College (2010)
 
 ### Biography
 
-I study how to reduce consumption of meat and animal products, and how we can tell whether an intervention worked.
+I study how to get people to eat less meat and fewer animal products, which is hard. My coauthors and I wrote a [meta-analysis](/papers/map-reduction.pdf) that calls it an unsolved problem, and I expect most of the strategies we have now, when scaled up, to reduce meat consumption by [about 1-2 percentage points](https://regressiontothemeat.substack.com/p/scaled-up-i-expect-defaults-to-reduce).
 
-I am a research scientist at Stanford's [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/), where I run experiments and write meta-analyses. I am also a nonresident fellow at Princeton's [Kahneman-Treisman Center for Behavioral Science & Public Policy](https://behavioralpolicy.princeton.edu/).
+I'm a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/) at Stanford and a nonresident fellow at the [Kahneman-Treisman Center for Behavioral Science & Public Policy](https://behavioralpolicy.princeton.edu/) at Princeton. I've also worked on meta-analyses about [preventing sexual violence](https://doi.org/10.1177/15291006231221978) and [intergroup contact](https://doi.org/10.1017/bpp.2018.25).
 
-I write [Regression to the Meat](https://regressiontothemeat.substack.com), a newsletter about meat reduction research, which is supported by a [Living Literature Review grant](https://coefficientgiving.org/funds/abundance-and-growth/living-literature-reviews/) from Coefficient Giving.
+I write [Regression to the Meat](https://regressiontothemeat.substack.com), a blog about research on reducing consumption of meat and animal products and some meta-science topics I find interesting. It's supported by a [Living Literature Review grant](https://coefficientgiving.org/funds/abundance-and-growth/living-literature-reviews/) from Coefficient Giving.
 
-In February 2027, I will join the animal welfare cohort of [Ambitious Impact](https://www.ambitiousimpact.com/)'s (AIM) [Charity Entrepreneurship Incubation Program](https://www.ambitiousimpact.com/incubation-program).
+In February 2027, I'm joining the animal welfare cohort of the [Charity Entrepreneurship Incubation Program](https://www.ambitiousimpact.com/incubation-program) at [Ambitious Impact](https://www.ambitiousimpact.com/) (AIM).
 
 ### Experience
 
