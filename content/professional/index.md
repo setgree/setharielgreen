@@ -89,7 +89,7 @@ See my [portfolio](/portfolio/) for the full list.
 -   [Plant Food System Summit](https://foodsystemsummit.org/), Berlin (November 2026)
 -   [Reducetarian Summit](https://www.reducetarian.org/summit-2026), Raleigh (October 2026)
 -   [AVA Summit](https://www.linkedin.com/feed/update/urn:li:ugcPost:7463932897675264000/), Toronto (May 2026)
--   [Food 4 Thought Innovations Festival](https://www.food4thoughtinnovations.org/stanford-festival), Stanford (April 2026)
+-   [Food 4 Thought Innovations Festival](https://web.archive.org/web/20260812062123/https://www.food4thoughtinnovations.org/stanford-festival), Stanford (April 2026)
 
 </div>
 <div>

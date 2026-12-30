@@ -15,7 +15,7 @@ title: "Portfolio"
 
 -   [Analysis of Open Data and Computational Reproducibility in Registered Reports in Psychology](https://doi.org/10.1177/2515245920918872) | [Replication Package](https://github.com/Lakens/reproducing_registered_reports) | with Pepijn Obels, Daniël Lakens, Nicholas A. Coles, and Jaroslav Gottfried (2020). *Advances in Methods and Practices in Psychological Science* 3(2): 229–237.
 
--   [Computational Reproducibility via Containers in Psychology](https://conferences.lnu.se/index.php/metapsychology/article/view/892) with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology* 3.
+-   [Computational Reproducibility via Containers in Psychology](https://doi.org/10.15626/MP.2018.892) with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology* 3.
 
 -   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25) | [Replication Package](https://doi.org/10.24433/CO.4024382.v7) | with Elizabeth Levy Paluck and Donald P. Green (2019). *Behavioural Public Policy* 3(2): 129–158.
 
@@ -53,7 +53,7 @@ I have presented my work at
 -   the [Plant Food System Summit](https://foodsystemsummit.org/) in Berlin (November 2026; [slides](https://github.com/setgree/presentations/tree/main/plant-food-system-summit-berlin-2026))
 -   the [Reducetarian Summit](https://www.reducetarian.org/summit-2026) in Raleigh (October 2026; [slides](https://github.com/setgree/presentations/tree/main/Reducetarian%20Summit%202026))
 -   the [AVA Summit](https://www.linkedin.com/feed/update/urn:li:ugcPost:7463932897675264000/) (May 2026)
--   the [Food 4 Thought Innovations Festival](https://www.food4thoughtinnovations.org/stanford-festival) at Stanford (April 2026)
+-   the [Food 4 Thought Innovations Festival](https://web.archive.org/web/20260812062123/https://www.food4thoughtinnovations.org/stanford-festival) at Stanford (April 2026)
 -   the [NEST online seminar](https://www.linkedin.com/posts/leonie-carolin-peiffer_nest-activity-7429049450410450944-gT4c) (March 2026)
 -   [RECAP](https://www.recapresearch.org/)'s monthly calls (September 2024, December 2025)
 -   the [Reducetarian Summit](https://www.reducetarian.org/summit-2025) in Atlanta (October 2025)
@@ -66,7 +66,7 @@ My presentation slides are generally available [here](https://github.com/setgree
 
 ### Media mentions
 
-My work has been covered in [Vox](https://www.vox.com/future-perfect/417717/meat-reduction-vegetarian-research), [Green Queen Media](https://www.greenqueen.com.hk/plant-based-vegan-menu-options-choice-architecture-meat-chipotle/), [Psychology Today](https://www.psychologytoday.com/us/blog/animals-and-us/202603/is-it-harder-to-cut-back-on-meat-than-to-quit-smoking), the [PHAIR blog](https://phairsociety.org/2026/04/29/reducing-meat-consumption-an-unsolved-problem/), [Sentient Media](https://sentientmedia.org/can-nudges-towards-plant-based-stick/), and [Faunalytics](https://faunalytics.org/convincing-people-to-stop-eating-meat-isnt-easy/). I was also interviewed by Marina Bolotnikova for Vox's [Where did all the vegan restaurants go?](https://www.vox.com/the-highlight/503739/vegan-restaurants-closing-animal-rights) (October 2026). (The [contact meta](https://doi.org/10.1017/bpp.2018.25) has been mentioned [many times](https://cambridge.altmetric.com/details/70248650/news).)
+My work has been covered in [Vox](https://www.vox.com/future-perfect/417717/meat-reduction-vegetarian-research), [Green Queen Media](https://www.greenqueen.com.hk/plant-based-vegan-menu-options-choice-architecture-meat-chipotle/), [Psychology Today](https://www.psychologytoday.com/us/blog/animals-and-us/202603/is-it-harder-to-cut-back-on-meat-than-to-quit-smoking), the [PHAIR blog](https://phairsociety.org/2026/04/29/reducing-meat-consumption-an-unsolved-problem/), [Sentient Media](https://sentientmedia.org/can-nudges-towards-plant-based-stick/), and [Faunalytics](https://faunalytics.org/convincing-people-to-stop-eating-meat-isnt-easy/). I was also interviewed by Marina Bolotnikova for Vox's [Where did all the vegan restaurants go?](https://www.vox.com/the-highlight/503739/vegan-restaurants-closing-animal-rights) (September 2026). (The [contact meta](https://doi.org/10.1017/bpp.2018.25) has been mentioned [many times](https://cambridge.altmetric.com/details/70248650/news).)
 
 </div>
 </div>

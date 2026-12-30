@@ -1,0 +1,21 @@
+{{ partial "header.html" . }}
+
+<main class="content" role="main">
+  <article class="article">
+    <!-- Post title -->
+    <h1 class="article-title">{{ .Title }}</h1>
+
+    <!-- Blog post date below title -->
+    {{ if eq .Section "blog" }}
+      <p class="post-date">{{ .Date.Format "2006-01-02" }}</p>
+    {{ end }}
+
+    <!-- Main content -->
+    <div class="article-content">
+      {{ .Content }}
+    </div>
+  </article>
+
+</main>
+
+{{ partial "footer.html" . }}
