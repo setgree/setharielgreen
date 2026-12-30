@@ -19,7 +19,7 @@ Hi I’m Seth!
 
 I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/).
 
-I live in Brooklyn, am [vegan](https://setharielgreen.com/blog/i-m-an-ethical-vegan-and-not-the-fun-kind/), and am an [AT thru-hiker](https://journeys.appalachiantrail.org/issue/spring-summer-2022/traveling-north/).
+I live in Brooklyn, am [vegan](https://setharielgreen.com/blog/i-m-an-ethical-vegan-and-not-the-fun-kind/), and an [AT thru-hiker](https://journeys.appalachiantrail.org/issue/spring-summer-2022/traveling-north/).
 
 I write a [newsletter](https://regressiontothemeat.substack.com/) about meat reduction research and a [personal blog](/blog).
 
