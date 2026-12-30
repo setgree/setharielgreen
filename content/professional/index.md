@@ -60,7 +60,7 @@ I previously worked on meta-analyses about [preventing sexual violence](https://
 
 <dl>
 <dt>Feb 2027</dt><dd>Incoming participant, Charity Entrepreneurship Incubation Program, AIM</dd>
-<dt>2026–present</dt><dd>Board Member, <a href="https://www.linkedin.com/company/faunalytics/">Faunalytics</a></dd>
+<dt>2026–present</dt><dd>Board Member, <a href="https://www.linkedin.com/posts/please-join-us-in-welcoming-two-new-members-share-7512964992220962819-0beZ/">Faunalytics</a></dd>
 <dt>2024–present</dt><dd>Research Scientist, Humane and Sustainable Food Lab, Stanford University</dd>
 <dt>2023–present</dt><dd>Nonresident Fellow, Kahneman-Treisman Center, Princeton University</dd>
 <dt>2022–2023</dt><dd>Researcher-Writer, Glo Foundation</dd>
@@ -88,7 +88,7 @@ See my [portfolio](/portfolio/) for the full list.
 
 -   [Plant Food System Summit](https://foodsystemsummit.org/), Berlin (November 2026)
 -   [Reducetarian Summit](https://www.reducetarian.org/summit-2026), Raleigh (October 2026)
--   [AVA Summit](https://www.linkedin.com/company/weareava/), Toronto (May 2026)
+-   [AVA Summit](https://www.linkedin.com/feed/update/urn:li:ugcPost:7463932897675264000/), Toronto (May 2026)
 -   [Food 4 Thought Innovations Festival](https://www.food4thoughtinnovations.org/stanford-festival), Stanford (April 2026)
 
 </div>
