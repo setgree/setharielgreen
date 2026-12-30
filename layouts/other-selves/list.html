@@ -1,6 +1,12 @@
 {{ partial "header.html" . }}
 
 {{ partial "cv_style.html" . }}
+<style>
+  /* only short links here, so keep the page narrow */
+  .content { max-width: 560px; }
+  .cv-panel { padding: 24px 28px; gap: 0 36px; }
+  .cv-panel ul { margin-bottom: 0; }
+</style>
 
 <main class="content" role="main">
   <article class="article cv">
