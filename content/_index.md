@@ -1,11 +1,21 @@
-Hi I’m Seth!
+<style>
+  /* text on the left, photos on the right, same top and bottom edges */
+  .content { max-width: 800px; }
+  .home { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 40px; }
+  .home-text { display: flex; flex-direction: column; justify-content: space-between; margin: -8px 0; }
+  .article-content .home-text p { margin: 0; }
+  .home img { display: block; width: 100%; height: auto; border-radius: 6px; }
+  @media (max-width: 800px) {
+    .home { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    .home-text { gap: 18px; margin: 0; }
+    .home-photos { order: -1; max-width: 400px; }
+  }
+</style>
 
-<div style="float: right; margin: 0 0 1rem 2rem; width: 49%; max-width: 400px; vertical-align: top;">
-  <img
-    src="/./_index_files/homepage-photos/seth-compendium.png"
-    alt="Photos of Seth"
-    style="width: 100%; height: auto; border-radius: 6px;" />
-</div>
+<div class="home">
+<div class="home-text">
+
+Hi I’m Seth!
 
 I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/).
 
@@ -13,6 +23,12 @@ I live in Brooklyn, am [vegan](https://setharielgreen.com/blog/i-m-an-ethical-ve
 
 I write a [newsletter](https://regressiontothemeat.substack.com/) about meat reduction research and a [personal blog](/blog).
 
-Here is my [CV](https://www.dropbox.com/scl/fi/gcrf1q5aidkh87yzr4l5m/Seth_Green_CV.pdf?rlkey=03l6tm8bi4m75j15hmg308gye&dl=0) and my [date-me doc](https://docs.google.com/document/d/1zyQGt7hMgV3iKj8vKlPMgS1ese2L3-ACGZixJAT0re0/edit?tab=t.0).
+Here is my [CV](https://www.dropbox.com/scl/fi/gcrf1q5aidkh87yzr4l5m/Seth_Green_CV.pdf?rlkey=03l6tm8bi4m75j15hmg308gye&dl=0) and [date-me doc](https://docs.google.com/document/d/1zyQGt7hMgV3iKj8vKlPMgS1ese2L3-ACGZixJAT0re0/edit?tab=t.0).
 
 Here is a more [professional bio](/professional/).
+
+</div>
+<div class="home-photos">
+  <img src="/./_index_files/homepage-photos/seth-compendium.png" alt="Photos of Seth" />
+</div>
+</div>
