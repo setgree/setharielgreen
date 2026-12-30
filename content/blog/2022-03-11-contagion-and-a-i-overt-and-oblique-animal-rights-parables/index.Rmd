@@ -9,7 +9,7 @@ tags:
 slug: contagion-and-a-i-overt-and-oblique-animal-rights-parables
 ---
 
-[Contagion](https://www.imdb.com/title/tt1598778/) got a lot of attention these past few years for being [eerily predictive](https://variety.com/2020/film/columns/contagion-the-movie-that-predicted-our-pandemic-1234590420/) and apparently inspiring some aspects of the [UK's  pandemic response](https://www.theguardian.com/film/filmblog/2021/feb/04/contagion-film-matt-hancock-covid-vaccine-policy-hollywood). I watched it last night, and it is indeed unnerving. I like the shots that lingered on high-touch surfaces; Sodenbergh knows that you're thinking of all the times you've been in all-too-close proximity with a sick person, and all the residue they leave behind.
+[Contagion](https://www.imdb.com/title/tt1598778/) got a lot of attention these past few years for being [eerily predictive](https://variety.com/2020/film/columns/contagion-the-movie-that-predicted-our-pandemic-1234590420/) and apparently inspiring some aspects of the [UK's  pandemic response](https://www.theguardian.com/film/filmblog/2021/feb/04/contagion-film-matt-hancock-covid-vaccine-policy-hollywood). I watched it last night, and it is indeed unnerving. I like the shots that lingered on high-touch surfaces; Soderbergh knows that you're thinking of all the times you've been in all-too-close proximity with a sick person, and all the residue they leave behind.
 
 But the movie really came together for me in its [last 80 seconds](https://www.youtube.com/watch?v=BwJvtbmlriA), which show a bulldozer destroying a bat's habitat, who then settles into a pigpen and infects a pig, who is then taken away, killed off-screen, and prepared for consumption by a chef who poses for a photo with Gwyneth Paltrow's character as the words 'Day 1' appear on-screen. (We've already learned that she's the [index case](https://en.wikipedia.org/wiki/Index_case).) This is a very plausible genesis story for a global pandemic, but why include it at all? Why not end with Matt Damon's character and his daughter celebrating a return to normalcy? 
 
@@ -18,7 +18,7 @@ I think the last scene serves to turn the movie into a parable, and I read it as
 Contrast this with [A.I. Artificial Intelligence](https://en.wikipedia.org/wiki/A.I._Artificial_Intelligence), which I watched last fall and found quite moving. Tim Kreider [calls the Star Wars prequels](https://www.nytimes.com/2019/12/20/opinion/star-wars-movie.html) "the most depressing blockbusters of all time — kids’ adventure films whose boy hero ends up a baby killer." I understand his point, but I think A.I. takes the bleak cake.^[In the non-blockbuster category, we also have [_The Road_](https://www.imdb.com/title/tt0898367/) and [_The Florida Project_](https://www.imdb.com/title/tt5649144/?ref_=nv_sr_srsg_0), the latter of which ruined my weekend one time. At least with the _Star Wars_ prequels, we know that there will soon be [A New Hope](https://en.wikipedia.org/wiki/Star_Wars_(film)).] It features
 
 * an underwater, uninhabited Manhattan in the near future;
-* huumans who are  unbearably cruel to the undeniably sentient and intelligent non-humans that they create;
+* humans who are  unbearably cruel to the undeniably sentient and intelligent non-humans that they create;
 * an entirely extinct human race by the film's end;
 * a little boy whose truest dream is to spend one perfect day with his mother, with no one around to distract them, and then to die. (That's how I read his eyes closing in the final shot, anyway.)
 

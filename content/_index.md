@@ -1,5 +1,5 @@
 ---
-title: "Seth Ariel Green"
+title: "Seth Ariel Green's website"
 description: "Seth Ariel Green is a research scientist at Stanford's Humane and Sustainable Food Lab."
 ---
 

@@ -11,7 +11,7 @@ An article in the _Wall Street Journal_ documents [LaGuardia Airport's remarkabl
 
 > It’s no longer appalling. It’s actually nice. In fact, when a panel of judges recently named the world’s best new airport building, the prestigious honor went to Terminal B.
 
-The design team ran some "clever experiments" see if things worked like intended: 
+The design team ran some "clever experiments" to see if things worked like intended: 
 
 > One was a live trial in which hundreds of friends and relatives came to a concourse of Terminal B right before it opened in 2018. They were handed tickets for phantom flights and given instructions—grab a coffee before heading to Gate 29, say—as the ORAT experts observed their behavior and studied their feedback. When they realized that certain signage was too subtle and the loudspeakers sounded different in a bustling environment, they added splashes of color and tweaked the volume so that real passengers wouldn’t get lost. 
 
@@ -27,7 +27,7 @@ Likewise, when I board the [3 train](https://en.wikipedia.org/wiki/3_(New_York_C
 
 Some stations have maps, but needing a guide is a kind of UX failure. Good user experience looks like a child picking up a video game controller for the first time and immediately figuring out how to play. Bad UX looks like tourists' puzzling over a map in a loud, chaotic environment. 
 
-That's why it's refreshing to read that LaGauardia took user journeys seriously in the design process. 
+That's why it's refreshing to read that LaGuardia took user journeys seriously in the design process. 
  
 What levers might we pull to get other projects to follow suit? 
 

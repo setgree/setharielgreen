@@ -15,7 +15,7 @@ title: "Portfolio"
 
 -   [Analysis of Open Data and Computational Reproducibility in Registered Reports in Psychology](https://doi.org/10.1177/2515245920918872) | [Replication Package](https://github.com/Lakens/reproducing_registered_reports) | with Pepijn Obels, Daniël Lakens, Nicholas A. Coles, and Jaroslav Gottfried (2020). *Advances in Methods and Practices in Psychological Science* 3(2): 229–237.
 
--   [Computational Reproducibility via Containers in Psychology](https://doi.org/10.15626/MP.2018.892) with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology* 3.
+-   [Computational Reproducibility via Containers in Psychology](https://doi.org/10.15626/MP.2018.892) | with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology* 3.
 
 -   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25) | [Replication Package](https://doi.org/10.24433/CO.4024382.v7) | with Elizabeth Levy Paluck and Donald P. Green (2019). *Behavioural Public Policy* 3(2): 129–158.
 
@@ -89,7 +89,7 @@ Favorite posts: [Meaningfully reducing meat consumption is an unsolved problem](
 </div>
 <div>
 
-### Politics, cultural, & personal
+### Political, cultural, & personal
 
 -   [Traveling North](https://journeys.appalachiantrail.org/issue/spring-summer-2022/traveling-north/), *Appalachian Trail Journeys*, spring/summer 2022.
 

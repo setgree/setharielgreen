@@ -10,7 +10,7 @@ slug: all-the-words-in-lord-of-the-rings-that-i-did-not-know
 
 Sixty-four in all! I had a sense of what some of these meant but included them if I wasn't pretty sure, and a lot of the usages were archaic.
 
-The joy of putting together a list like this was both learning a bunch of fun words and also engaging with the people who have tread before me in understanding LOTR minutiae, e.g., the folks who wrote the [Tolkien Glossary](http://www.tolkienenglishglossary.com/Lord_of__The_Rings/Lord_of_the_Rings_T_-_Z/lord_of_the_rings_t_-_z.html) and _[Tolkien and the OED](https://www.oed.com/applib/newsitem/30/tolkien-and-the-oed)_.
+The joy of putting together a list like this was both learning a bunch of fun words and also engaging with the people who have trod before me in understanding LOTR minutiae, e.g., the folks who wrote the [Tolkien Glossary](http://www.tolkienenglishglossary.com/Lord_of__The_Rings/Lord_of_the_Rings_T_-_Z/lord_of_the_rings_t_-_z.html) and _[Tolkien and the OED](https://www.oed.com/applib/newsitem/30/tolkien-and-the-oed)_.
 
 1. **adamant**: _Noun_: very hard native crystalline carbon valued as a gem.
 2. **affray**: _Noun_: noisy quarrel; a noisy fight.
@@ -29,7 +29,7 @@ The joy of putting together a list like this was both learning a bunch of fun wo
 15. **dell**: _Noun_: A deep, natural hollow in land, often with wooded slopes; a small valley; a vale.
 16. **dingle**: _Noun_:a tree-shadowed dell, a small wooded hollow.
 17. **dolven**: _Verb_ (Adjective in context): Delve. Made or obtained by digging.
-18. **dwimmer**: _Adjective_ (and nonce word!): Knowledgeable, crafty, or skilled in the art of magic. (Saruman is described as 'dwimmer-crafty', and Éowyn calls the Witch-King '[Dwimmerlaik](http://tolkiengateway.net/wiki/Dwimmerlaik).)
+18. **dwimmer**: _Adjective_ (and nonce word!): Knowledgeable, crafty, or skilled in the art of magic. (Saruman is described as 'dwimmer-crafty', and Éowyn calls the Witch-King '[Dwimmerlaik](http://tolkiengateway.net/wiki/Dwimmerlaik)'.)
 19. **eaves**: _Noun_: the overhang at the lower edge of a roof.
 20. **embrasure**: _Noun_: an opening in a wall or ship or armored vehicle.
 21. **eyot**: _Noun_: An islet; an ait (a small island in a river).
@@ -45,9 +45,9 @@ The joy of putting together a list like this was both learning a bunch of fun wo
 31. **habergeon**: _Noun_:  A short hauberk, reaching to the middle of the thighs; hence any hauberk. Hauberk: a piece of armor orig. intended for the protection of the neck and shoulders, but early developed into a long coat of mail reaching below the knees.
 32. **hillock**: _Noun_: a small natural hill.
 33. **hummock**: _Noun_: A knoll or hillock (a small hill or mound).
-34. **hythe**: _ Noun_: Hithe. A port or haven; esp., a landing place on a river.
+34. **hythe**: _Noun_: Hithe. A port or haven; esp., a landing place on a river.
 35. **islet**: _Noun_: a small island.
-36. **kerb**: _Noun_: an edge between a sidewalk and a roadway consisting of a line of curbstones (usually forming part of a gutter.
+36. **kerb**: _Noun_: an edge between a sidewalk and a roadway consisting of a line of curbstones (usually forming part of a gutter).
 37. **laved**: _Verb_: wash or flow against; cleanse (one's body, wash ones face and hands).
 38. **lee**: _Noun_: Shelter; esp., the side or part that is sheltered or turned away from the wind.
 39. **louver**: _Noun_: A turret or lantern on the roof of a medieval building, to supply ventilation or light; one of a set of parallel slats in a door or window to admit air and reject rain.
@@ -62,7 +62,7 @@ The joy of putting together a list like this was both learning a bunch of fun wo
 48. **ramifying**: _Verb_: have or develop complicating consequences; grow and send out branches or branch-like structures; divide into two or more branches so as to form a fork.
 49. **recreant**: _Noun_: an abject coward; a disloyal person who betrays or deserts his cause or religion or political party or friend etc.; _Adjective_: having deserted a cause or principle; lacking even the rudiments of courage; abjectly fearful.
 50. **rede **: _Noun_: advice or counsel given by one person to another; To counsel or advise; also to explain or interpret; also to relate or tell; a plan, design, or scheme.
-51. **sable **: _Noun_:  a very dark black; an artists brush made of sable hairs, the expensive dark brown fur of the marten;; a scarf (or trimming; marten of northern Asian forests having luxuriant dark brown fur).
+51. **sable **: _Noun_:  a very dark black; an artists brush made of sable hairs, the expensive dark brown fur of the marten; a scarf (or trimming; marten of northern Asian forests having luxuriant dark brown fur).
 52. **sortie**: _Noun_: a military action in which besieged troops burst forth from their position; (military; as in a military operation.
 53. **sties**: _Noun_: an infection of the sebaceous gland of the eyelid; a pen for swine.
 54. **sward**: _Noun_: surface layer of ground containing a mat of grass and grass roots.
