@@ -14,3 +14,5 @@ I live in Brooklyn, I am [vegan](https://setharielgreen.com/blog/i-m-an-ethical-
 I write a [newsletter](https://regressiontothemeat.substack.com/) about meat reduction research and a [personal blog](/blog).
 
 Here is my [CV](https://www.dropbox.com/scl/fi/gcrf1q5aidkh87yzr4l5m/Seth_Green_CV.pdf?rlkey=03l6tm8bi4m75j15hmg308gye&dl=0) and my [date-me doc](https://docs.google.com/document/d/1zyQGt7hMgV3iKj8vKlPMgS1ese2L3-ACGZixJAT0re0/edit?tab=t.0).
+
+[Show me a serious bio](/professional/)
