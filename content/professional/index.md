@@ -52,9 +52,9 @@ I study strategies to reduce consumption of factory farmed animal products and i
 
 I write [Regression to the Meat](https://regressiontothemeat.substack.com), a newsletter about research to reduce meat consumption, which is supported by a [Living Literature Review grant](https://coefficientgiving.org/funds/abundance-and-growth/living-literature-reviews/) from Coefficient Giving.
 
-In February 2027, I am joining the animal welfare cohort of the [Charity Entrepreneurship Incubation Program](https://www.ambitiousimpact.com/incubation-program) at [Ambitious Impact](https://www.ambitiousimpact.com/) (AIM).
+In February 2027, I am joining the [animal welfare cohort](https://ambitiousimpact.substack.com/p/aims-first-ever-dedicated-animal) of the [Charity Entrepreneurship Incubation Program](https://www.ambitiousimpact.com/incubation-program) at [Ambitious Impact](https://www.ambitiousimpact.com/) (AIM).
 
-I have also worked on meta-analyses about [preventing sexual violence](https://doi.org/10.1177/15291006231221978) and [intergroup contact](https://doi.org/10.1017/bpp.2018.25).
+I previously worked on meta-analyses about [preventing sexual violence](https://doi.org/10.1177/15291006231221978) and [intergroup contact](https://doi.org/10.1017/bpp.2018.25).
 
 ### Experience
 
