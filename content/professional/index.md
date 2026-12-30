@@ -60,7 +60,7 @@ I previously worked on meta-analyses about [preventing sexual violence](https://
 
 <dl>
 <dt>Feb 2027</dt><dd>Incoming participant, Charity Entrepreneurship Incubation Program, AIM</dd>
-<dt>2026–present</dt><dd>Board Member, <a href="https://www.linkedin.com/posts/please-join-us-in-welcoming-two-new-members-share-7512964992220962819-0beZ/">Faunalytics</a></dd>
+<dt>2026–present</dt><dd><a href="https://www.linkedin.com/posts/please-join-us-in-welcoming-two-new-members-share-7512964992220962819-0beZ/">Board Member</a>, <a href="https://faunalytics.org/">Faunalytics</a></dd>
 <dt>2024–present</dt><dd>Research Scientist, Humane and Sustainable Food Lab, Stanford University</dd>
 <dt>2023–present</dt><dd>Nonresident Fellow, Kahneman-Treisman Center, Princeton University</dd>
 <dt>2022–2023</dt><dd>Researcher-Writer, Glo Foundation</dd>
