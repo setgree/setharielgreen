@@ -10,7 +10,7 @@
 
 -   [Computational reproducibility via containers in psychology](https://conferences.lnu.se/index.php/metapsychology/article/view/892) with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology* 3.
 
--   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25) | [Replication Package](https://doi.org/10.24433/CO.4024382.v7) with Elizabeth Levy Paluck and Donald P. Green (2018). *Behavioural Public Policy* 3(2): 129–158.
+-   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25) | [Replication Package](https://doi.org/10.24433/CO.4024382.v7) with Elizabeth Levy Paluck and Donald P. Green (2019). *Behavioural Public Policy* 3(2): 129–158.
 
 ### Working papers & preprints
 

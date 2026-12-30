@@ -77,7 +77,7 @@ I have also worked on meta-analyses about [preventing sexual violence](https://d
 -   [Computational reproducibility via containers in psychology](https://conferences.lnu.se/index.php/metapsychology/article/view/892), with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology*.
 -   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25), with Elizabeth Levy Paluck and Donald P. Green (2019). *Behavioural Public Policy*.
 
-### Preprints
+### Working papers
 
 -   [No evidence of rebound effects or reactance after a meat-free buffet lunch](/papers/rebound.pdf), with Natalia Lawrence, Ella Myers, and Cassandra Lowe (2026). *PsyArXiv*.
 -   [Five observations on five years of contact hypothesis research](/papers/five-observations.pdf) (2024). *SocArXiv*.
