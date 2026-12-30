@@ -48,7 +48,7 @@ B.A. in Political Science with High Honors, Swarthmore College (2010)
 
 ### Biography
 
-I study strategies to reduce consumption of meat and animal products and increase consumption of ethical alternatives. I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/) at Stanford and a nonresident fellow at the [Kahneman-Treisman Center for Behavioral Science & Public Policy](https://behavioralpolicy.princeton.edu/) at Princeton.
+I study strategies to reduce consumption of factory farmed animal products and increase consumption of ethical alternatives. I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/) at Stanford and a nonresident fellow at the [Kahneman-Treisman Center for Behavioral Science & Public Policy](https://behavioralpolicy.princeton.edu/) at Princeton.
 
 I write [Regression to the Meat](https://regressiontothemeat.substack.com), a newsletter about research to reduce meat consumption, which is supported by a [Living Literature Review grant](https://coefficientgiving.org/funds/abundance-and-growth/living-literature-reviews/) from Coefficient Giving.
 
