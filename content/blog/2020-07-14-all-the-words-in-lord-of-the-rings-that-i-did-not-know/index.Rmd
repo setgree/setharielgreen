@@ -10,7 +10,7 @@ slug: all-the-words-in-lord-of-the-rings-that-i-did-not-know
 
 Sixty-four in all! I had a sense of what some of these meant but included them if I wasn't pretty sure, and a lot of the usages were archaic.
 
-The joy of putting together a list like this was both learning a bunch of fun words and also engaging with the people who have trod before me in understanding LOTR minutiae, e.g., the folks who wrote the [Tolkien Glossary](https://tolkiengateway.net/wiki/A_Tolkien_English_Glossary) and _[Tolkien and the OED](https://www.oed.com/applib/newsitem/30/tolkien-and-the-oed)_.
+The joy of putting together a list like this was both learning a bunch of fun words and also engaging with the people who have trod before me in understanding LOTR minutiae, e.g., the folks who wrote the [Tolkien Glossary](https://tolkiengateway.net/wiki/A_Tolkien_English_Glossary) and _[Tolkien and the OED](https://web.archive.org/web/20200808213851/https://www.oed.com/applib/newsitem/30/tolkien-and-the-oed)_.
 
 1. **adamant**: _Noun_: very hard native crystalline carbon valued as a gem.
 2. **affray**: _Noun_: noisy quarrel; a noisy fight.
