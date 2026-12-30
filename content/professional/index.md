@@ -72,9 +72,9 @@ I previously worked on meta-analyses about [preventing sexual violence](https://
 
 -   [Meaningfully reducing consumption of meat and animal products is an unsolved problem: A meta-analysis](/papers/map-reduction.pdf), with Benny Smith and Maya Mathur (2026). *Appetite*.
 -   [Effects of adding plant-based menu options on meat selection frequency: A randomized controlled experiment](/papers/tacos.pdf), with Jessica Hope, Jacob Peacock, and Maya Mathur (2026). *Food Quality and Preference*.
--   [Preventing sexual violence: A behavioral problem without a behaviorally informed solution](https://doi.org/10.1177/15291006231221978), with Roni Porat, Ana Gantman, John-Henry Pezzuto, and Elizabeth Levy Paluck (2024). *Psychological Science in the Public Interest*.
--   [Analysis of open data and computational reproducibility in registered reports in psychology](https://doi.org/10.1177/2515245920918872), with Pepijn Obels, Daniël Lakens, Nicholas A. Coles, and Jaroslav Gottfried (2020). *Advances in Methods and Practices in Psychological Science*.
--   [Computational reproducibility via containers in psychology](https://conferences.lnu.se/index.php/metapsychology/article/view/892), with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology*.
+-   [Preventing Sexual Violence: A Behavioral Problem Without a Behaviorally Informed Solution](https://doi.org/10.1177/15291006231221978), with Roni Porat, Ana Gantman, John-Henry Pezzuto, and Elizabeth Levy Paluck (2024). *Psychological Science in the Public Interest*.
+-   [Analysis of Open Data and Computational Reproducibility in Registered Reports in Psychology](https://doi.org/10.1177/2515245920918872), with Pepijn Obels, Daniël Lakens, Nicholas A. Coles, and Jaroslav Gottfried (2020). *Advances in Methods and Practices in Psychological Science*.
+-   [Computational Reproducibility via Containers in Psychology](https://conferences.lnu.se/index.php/metapsychology/article/view/892), with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology*.
 -   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25), with Elizabeth Levy Paluck and Donald P. Green (2019). *Behavioural Public Policy*.
 
 ### Working papers
