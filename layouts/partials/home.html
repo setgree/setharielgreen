@@ -4,8 +4,15 @@
 {{ partial "cv_style.html" .page }}
 
 <style>
-  .cv .bio-fun, .cv.fun .bio-pro { display: none; }
-  .cv.fun .bio-fun { display: block; }
+  .cv img.bio-fun, .cv.fun img.bio-pro { display: none; }
+  .cv.fun img.bio-fun { display: block; }
+  /* both bios sit in the same grid cell, so the space always fits the longer one and
+     nothing below moves; the switch link is pinned to the bottom so it stays put too */
+  .bios { display: grid; }
+  .bios > div { grid-area: 1 / 1; display: flex; flex-direction: column; }
+  .bios > div > p:last-child { margin-top: auto; }
+  .cv .bios .bio-fun, .cv.fun .bios .bio-pro { visibility: hidden; }
+  .cv.fun .bios .bio-fun { visibility: visible; }
 </style>
 
 <main class="content" role="main">

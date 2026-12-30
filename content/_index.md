@@ -7,7 +7,7 @@ description: "Seth Ariel Green is a research scientist at Stanford's Humane and 
 <aside>
 
 <img class="cv-photo bio-pro" src="/_index_files/homepage-photos/panel-face.png" alt="Seth Ariel Green speaking into a microphone on a panel at the Reducetarian Summit" />
-<img class="cv-photo bio-fun" src="/_index_files/homepage-photos/seth-fun-collage.jpg" alt="Photos of Seth lounging in a park, hiking, and wearing a sombrero and sundress" />
+<img class="cv-photo bio-fun" src="/_index_files/homepage-photos/seth-fun-collage.jpg" alt="Photos of Seth lounging in a park, rafting, climbing, and hiking" />
 
 <div class="cv-card">
 
@@ -54,6 +54,7 @@ B.A. in Political Science with High Honors, Swarthmore College (2010)
 
 ### Biography
 
+<div class="bios">
 <div class="bio-pro">
 
 I study strategies to reduce consumption of factory farmed animal products and increase consumption of ethical alternatives. I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/) at Stanford and am soon to join the [animal welfare cohort](https://ambitiousimpact.substack.com/p/aims-first-ever-dedicated-animal) of the [Charity Entrepreneurship Incubation Program](https://www.ambitiousimpact.com/incubation-program) at [Ambitious Impact](https://www.ambitiousimpact.com/) (AIM).
@@ -62,12 +63,13 @@ I write [Regression to the Meat](https://regressiontothemeat.substack.com), a ne
 
 I previously worked on meta-analyses about [preventing sexual violence](https://doi.org/10.1177/15291006231221978) and [intergroup contact](https://doi.org/10.1017/bpp.2018.25).
 
-<a class="bio-switch" href="/fun/">Switch to the fun bio</a>
+<p><a class="bio-switch" href="/fun/">Switch to the fun bio</a></p>
 
 </div>
 <div class="bio-fun">
 {{< funbio >}}
 <p><a class="bio-switch" href="/">Switch to the professional bio</a></p>
+</div>
 </div>
 
 ### Experience

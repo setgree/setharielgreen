@@ -10,4 +10,6 @@ I research strategies for ending factory farming.
 
 I live in Brooklyn, I’m [vegan](https://setharielgreen.com/blog/i-m-an-ethical-vegan-and-not-the-fun-kind/), and I [thru-hiked the Appalachian Trail](https://journeys.appalachiantrail.org/issue/spring-summer-2022/traveling-north/) in 2021.
 
+I climb, run, and see a lot of movies at Nitehawk.
+
 I am on the dating market! Here is my [date me doc](https://docs.google.com/document/d/1zyQGt7hMgV3iKj8vKlPMgS1ese2L3-ACGZixJAT0re0/edit?tab=t.0).
