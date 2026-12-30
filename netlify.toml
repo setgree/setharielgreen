@@ -25,3 +25,9 @@ status = 301
 from = "/dateme"
 to = "https://docs.google.com/document/d/1zyQGt7hMgV3iKj8vKlPMgS1ese2L3-ACGZixJAT0re0/edit"
 status = 301
+
+# unlisted page: keep it out of search engines
+[[headers]]
+for = "/professional/*"
+[headers.values]
+X-Robots-Tag = "noindex"
