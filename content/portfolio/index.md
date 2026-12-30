@@ -52,7 +52,7 @@ I have presented my work at
 
 -   the [Plant Food System Summit](https://foodsystemsummit.org/) in Berlin (November 2026; [slides](https://github.com/setgree/presentations/tree/main/plant-food-system-summit-berlin-2026))
 -   the [Reducetarian Summit](https://www.reducetarian.org/summit-2026) in Raleigh (October 2026; [slides](https://github.com/setgree/presentations/tree/main/Reducetarian%20Summit%202026))
--   the [AVA Summit](https://substack.com/@setharielgreen/note/c-259121467) (May 2026)
+-   the [AVA Summit](https://www.linkedin.com/feed/update/urn:li:activity:7460732752477466625/) (May 2026)
 -   the [Food 4 Thought Innovations Festival](https://www.food4thoughtinnovations.org/stanford-festival) at Stanford (April 2026)
 -   the [NEST online seminar](https://www.linkedin.com/posts/leonie-carolin-peiffer_nest-activity-7429049450410450944-gT4c) (March 2026)
 -   [RECAP](https://www.recapresearch.org/)'s monthly calls (September 2024, December 2025)
