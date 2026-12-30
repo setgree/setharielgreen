@@ -59,6 +59,8 @@ I write [Regression to the Meat](https://regressiontothemeat.substack.com), a ne
 
 I previously worked on meta-analyses about [preventing sexual violence](https://doi.org/10.1177/15291006231221978) and [intergroup contact](https://doi.org/10.1017/bpp.2018.25).
 
+Here is my [fun homepage](/fun/).
+
 ### Experience
 
 <dl>
@@ -106,4 +108,4 @@ See my [portfolio](/portfolio/) for the full list.
 </div>
 </div>
 
-<p style="margin-top: 32px;">See my <a href="/portfolio/">portfolio</a> for all talks and media. Here is my <a href="/fun/">fun homepage</a>.</p>
+<p style="margin-top: 32px;">See my <a href="/portfolio/">portfolio</a> for all talks and media.</p>
