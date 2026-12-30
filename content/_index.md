@@ -2,7 +2,7 @@
   /* text on the left, photos on the right, same top and bottom edges */
   .content { max-width: 800px; }
   .home { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 40px; }
-  .home-text { display: flex; flex-direction: column; justify-content: space-between; margin: -8px 0; }
+  .home-text { display: flex; flex-direction: column; justify-content: space-between; margin: -8px 0 0; }
   .article-content .home-text p { margin: 0; }
   .home img { display: block; width: 100%; height: auto; border-radius: 6px; }
   @media (max-width: 800px) {
