@@ -1,7 +1,7 @@
 <style>
   /* text on the left, photos on the right, same top and bottom edges */
   .content { max-width: 800px; }
-  .home { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 40px; }
+  .home { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 40px; }
   .home-text { display: flex; flex-direction: column; justify-content: space-between; margin: -8px 0 0; }
   .article-content .home-text p { margin: 0; }
   .home img { display: block; width: 100%; height: auto; border-radius: 6px; }
@@ -17,7 +17,7 @@
 
 Hi I’m Seth!
 
-I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/).
+I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/). In February 2027, I will join the [animal welfare cohort](https://ambitiousimpact.substack.com/p/aims-first-ever-dedicated-animal) at [Ambitious Impact](https://www.ambitiousimpact.com/) (AIM).
 
 I live in Brooklyn, I’m [vegan](https://setharielgreen.com/blog/i-m-an-ethical-vegan-and-not-the-fun-kind/), and I [thru-hiked the AT](https://journeys.appalachiantrail.org/issue/spring-summer-2022/traveling-north/) in 2021.
 

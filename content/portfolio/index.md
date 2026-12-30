@@ -1,26 +1,30 @@
+---
+title: "Portfolio"
+---
+
 <div class="cv-cols">
 <div>
 
 ### Peer-reviewed articles
 
--   [Meaningfully reducing consumption of meat and animal products is an unsolved problem: A meta-analysis](/papers/map-reduction.pdf) | [Replication Package](https://doi.org/10.24433/CO.6020578.v2) with Benny Smith and Maya Mathur (2026). *Appetite* 216.
+-   [Meaningfully reducing consumption of meat and animal products is an unsolved problem: A meta-analysis](/papers/map-reduction.pdf) | [Replication Package](https://doi.org/10.24433/CO.6020578.v2) | with Benny Smith and Maya Mathur (2026). *Appetite* 216.
 
--   [Effects of adding plant-based menu options on meat selection frequency: A randomized controlled experiment](/papers/tacos.pdf) | [Replication Package](https://github.com/hsflabstanford/tacos-rct) with Jessica Hope, Jacob Peacock, and Maya Mathur (2026). *Food Quality and Preference* 105931.
+-   [Effects of adding plant-based menu options on meat selection frequency: A randomized controlled experiment](/papers/tacos.pdf) | [Replication Package](https://github.com/hsflabstanford/tacos-rct) | with Jessica Hope, Jacob Peacock, and Maya Mathur (2026). *Food Quality and Preference* 105931.
 
--   [Preventing Sexual Violence: A Behavioral Problem Without a Behaviorally Informed Solution](https://doi.org/10.1177/15291006231221978) | [Replication Package](https://doi.org/10.24433/CO.5471833.v2) with Roni Porat, Ana Gantman, John-Henry Pezzuto, and Elizabeth Levy Paluck (2024). *Psychological Science in the Public Interest* 25(1): 4–29.
+-   [Preventing Sexual Violence: A Behavioral Problem Without a Behaviorally Informed Solution](https://doi.org/10.1177/15291006231221978) | [Replication Package](https://doi.org/10.24433/CO.5471833.v2) | with Roni Porat, Ana Gantman, John-Henry Pezzuto, and Elizabeth Levy Paluck (2024). *Psychological Science in the Public Interest* 25(1): 4–29.
 
--   [Analysis of Open Data and Computational Reproducibility in Registered Reports in Psychology](https://doi.org/10.1177/2515245920918872) | [Replication Package](https://github.com/Lakens/reproducing_registered_reports) with Pepijn Obels, Daniël Lakens, Nicholas A. Coles, and Jaroslav Gottfried (2020). *Advances in Methods and Practices in Psychological Science* 3(2): 229–237.
+-   [Analysis of Open Data and Computational Reproducibility in Registered Reports in Psychology](https://doi.org/10.1177/2515245920918872) | [Replication Package](https://github.com/Lakens/reproducing_registered_reports) | with Pepijn Obels, Daniël Lakens, Nicholas A. Coles, and Jaroslav Gottfried (2020). *Advances in Methods and Practices in Psychological Science* 3(2): 229–237.
 
 -   [Computational Reproducibility via Containers in Psychology](https://conferences.lnu.se/index.php/metapsychology/article/view/892) with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology* 3.
 
--   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25) | [Replication Package](https://doi.org/10.24433/CO.4024382.v7) with Elizabeth Levy Paluck and Donald P. Green (2019). *Behavioural Public Policy* 3(2): 129–158.
+-   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25) | [Replication Package](https://doi.org/10.24433/CO.4024382.v7) | with Elizabeth Levy Paluck and Donald P. Green (2019). *Behavioural Public Policy* 3(2): 129–158.
 
 </div>
 <div>
 
 ### Working papers & preprints
 
--   [No evidence of rebound effects or reactance after a meat-free buffet lunch](/papers/rebound.pdf) | [Replication Package](https://github.com/setgree/veg-rebound) with Natalia Lawrence, Ella Myers, and Cassandra Lowe (2026). *PsyArXiv* preprint.
+-   [No evidence of rebound effects or reactance after a meat-free buffet lunch](/papers/rebound.pdf) | [Replication Package](https://github.com/setgree/veg-rebound) | with Natalia Lawrence, Ella Myers, and Cassandra Lowe (2026). *PsyArXiv* preprint.
 
 -   [Five Observations on Five Years of Contact Hypothesis Research](/papers/five-observations.pdf) (2024). *SocArXiv* preprint.
 

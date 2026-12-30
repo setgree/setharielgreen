@@ -68,19 +68,14 @@ I previously worked on meta-analyses about [preventing sexual violence](https://
 <dt>2015–2016</dt><dd>Consultant and Research Associate, Innovations for Poverty Action</dd>
 </dl>
 
-### Peer-reviewed articles
+### Selected papers
 
 -   [Meaningfully reducing consumption of meat and animal products is an unsolved problem: A meta-analysis](/papers/map-reduction.pdf), with Benny Smith and Maya Mathur (2026). *Appetite*.
 -   [Effects of adding plant-based menu options on meat selection frequency: A randomized controlled experiment](/papers/tacos.pdf), with Jessica Hope, Jacob Peacock, and Maya Mathur (2026). *Food Quality and Preference*.
 -   [Preventing Sexual Violence: A Behavioral Problem Without a Behaviorally Informed Solution](https://doi.org/10.1177/15291006231221978), with Roni Porat, Ana Gantman, John-Henry Pezzuto, and Elizabeth Levy Paluck (2024). *Psychological Science in the Public Interest*.
--   [Analysis of Open Data and Computational Reproducibility in Registered Reports in Psychology](https://doi.org/10.1177/2515245920918872), with Pepijn Obels, Daniël Lakens, Nicholas A. Coles, and Jaroslav Gottfried (2020). *Advances in Methods and Practices in Psychological Science*.
--   [Computational Reproducibility via Containers in Psychology](https://conferences.lnu.se/index.php/metapsychology/article/view/892), with April Clyburne-Sherin and Xu Fei (2019). *Meta-Psychology*.
 -   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25), with Elizabeth Levy Paluck and Donald P. Green (2019). *Behavioural Public Policy*.
 
-### Working papers
-
--   [No evidence of rebound effects or reactance after a meat-free buffet lunch](/papers/rebound.pdf), with Natalia Lawrence, Ella Myers, and Cassandra Lowe (2026). *PsyArXiv*.
--   [Five observations on five years of contact hypothesis research](/papers/five-observations.pdf) (2024). *SocArXiv*.
+See my [portfolio](/portfolio/) for the full list.
 
 </div>
 </div>
@@ -88,16 +83,12 @@ I previously worked on meta-analyses about [preventing sexual violence](https://
 <div class="cv-panel">
 <div>
 
-### Speaking engagements
+### Selected talks
 
 -   [Plant Food System Summit](https://foodsystemsummit.org/), Berlin (November 2026)
 -   [Reducetarian Summit](https://www.reducetarian.org/summit-2026), Raleigh (October 2026)
 -   AVA Summit, Toronto (May 2026)
 -   [Food 4 Thought Innovations Festival](https://www.food4thoughtinnovations.org/stanford-festival), Stanford (April 2026)
--   [NEST online seminar](https://www.linkedin.com/posts/leonie-carolin-peiffer_nest-activity-7429049450410450944-gT4c) (March 2026)
--   [RECAP](https://www.recapresearch.org/) monthly calls (September 2024, December 2025)
--   [Reducetarian Summit](https://www.reducetarian.org/summit-2025), Atlanta (October 2025)
--   [Humane and Sustainable Food Lab seminar](https://www.youtube.com/watch?v=oW2dZmUCVQU), Stanford (June 2024)
 
 </div>
 <div>
@@ -106,12 +97,10 @@ I previously worked on meta-analyses about [preventing sexual violence](https://
 
 -   *The Vegan Report*, [The Future of Animal Advocacy](https://podcasts.apple.com/us/podcast/the-future-of-animal-advocacy-cage-free-meat-free-ai-plf-more/id1696354695?i=1000806340930) (December 2026)
 -   *Psychology Today*, [Is It Harder to Cut Back on Meat Than to Quit Smoking?](https://www.psychologytoday.com/us/blog/animals-and-us/202603/is-it-harder-to-cut-back-on-meat-than-to-quit-smoking) (March 2026)
--   Better Food Foundation, [A Rigorous Look at Behavioral Nudges](https://www.youtube.com/watch?v=9hozYKqvDZg) (March 2026)
 -   *How I Learned to Love Shrimp*, [Why reducing meat consumption is hard and what actually works](https://www.buzzsprout.com/2122817/episodes/18730635) (February 2026)
--   *Our Hen House*, [The Vegan Persuasion Problem](https://www.ourhenhouse.org/ep873/) (November 2025)
 -   *Vox*, [Is it even possible to convince people to stop eating meat?](https://www.vox.com/future-perfect/417717/meat-reduction-vegetarian-research) (June 2025)
 
 </div>
 </div>
 
-<p style="margin-top: 32px;">Here is my <a href="/">regular homepage</a>.</p>
+<p style="margin-top: 32px;">See my <a href="/portfolio/">portfolio</a> for all talks and media. Here is my <a href="/">regular homepage</a>.</p>

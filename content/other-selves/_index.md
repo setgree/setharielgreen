@@ -1,3 +1,7 @@
+---
+title: "Other media"
+---
+
 I/my work can also be found on:
 
 <div class="cv-panel" style="margin-top: 24px;">
