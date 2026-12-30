@@ -30,10 +30,6 @@ enableGitInfo = true
     name = "Portfolio"
     url = "/portfolio/"
     weight = 4
-[[menu.main]]
-    name = "Other media"
-    url = "/other-selves/"
-    weight = 5
 
 
 

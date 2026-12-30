@@ -63,6 +63,8 @@ I write [Regression to the Meat](https://regressiontothemeat.substack.com), a ne
 
 I previously worked on meta-analyses about [preventing sexual violence](https://doi.org/10.1177/15291006231221978) and [intergroup contact](https://doi.org/10.1017/bpp.2018.25).
 
+You can also find me on [LinkedIn](https://www.linkedin.com/in/setgree), [GitHub](https://github.com/setgree/), [Google Scholar](https://scholar.google.com/citations?user=66CRLeoAAAAJ&hl=en), [ORCID](https://orcid.org/0000-0003-3909-1969), and [OSF](https://osf.io/j2qva/).
+
 <p><a class="bio-switch" href="/fun/">Switch to a fun bio</a>.</p>
 
 </div>

@@ -40,3 +40,8 @@ status = 301
 from = "/professional"
 to = "/"
 status = 301
+
+[[redirects]]
+from = "/other-selves"
+to = "/"
+status = 301
