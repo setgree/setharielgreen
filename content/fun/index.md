@@ -6,7 +6,7 @@ build:
 
 Hi I’m Seth!
 
-I research strategies for ending factory farming.
+I research strategies for ending factory farming at [foodlabstanford.com](https://www.foodlabstanford.com/).
 
 I live in Brooklyn, I’m [vegan](https://setharielgreen.com/blog/i-m-an-ethical-vegan-and-not-the-fun-kind/), and I [thru-hiked the Appalachian Trail](https://journeys.appalachiantrail.org/issue/spring-summer-2022/traveling-north/) in 2021.
 
