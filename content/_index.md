@@ -11,11 +11,11 @@ description: "Seth Ariel Green is a research scientist at Stanford's Humane and 
 
 <div class="cv-card">
 
-### Contact
+### Links
 
 [setgree@stanford.edu](mailto:setgree@stanford.edu)
 
-[Newsletter](https://regressiontothemeat.substack.com) · [GitHub](https://github.com/setgree)
+[Newsletter](https://regressiontothemeat.substack.com) · [CV](https://www.dropbox.com/scl/fi/gcrf1q5aidkh87yzr4l5m/Seth_Green_CV.pdf?rlkey=03l6tm8bi4m75j15hmg308gye&dl=0)
 
 </div>
 <div class="cv-card">
