@@ -1,7 +1,7 @@
 <style>
   /* text on the left, photos on the right, same top and bottom edges */
   .content { max-width: 800px; }
-  .home { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 40px; }
+  .home { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 40px; }
   .home-text { display: flex; flex-direction: column; justify-content: space-between; margin: -8px 0 0; }
   .article-content .home-text p { margin: 0; }
   .home img { display: block; width: 100%; height: auto; border-radius: 6px; }
@@ -21,7 +21,7 @@ I am a research scientist at the [Humane and Sustainable Food Lab](https://www.f
 
 I live in Brooklyn, am [vegan](https://setharielgreen.com/blog/i-m-an-ethical-vegan-and-not-the-fun-kind/), and an [AT thru-hiker](https://journeys.appalachiantrail.org/issue/spring-summer-2022/traveling-north/).
 
-I write a [newsletter](https://regressiontothemeat.substack.com/) about meat reduction research and a [personal blog](/blog).
+I write a [newsletter](https://regressiontothemeat.substack.com/) about meat reduction research and a [blog](/blog).
 
 Here is my [CV](https://www.dropbox.com/scl/fi/gcrf1q5aidkh87yzr4l5m/Seth_Green_CV.pdf?rlkey=03l6tm8bi4m75j15hmg308gye&dl=0) and [date-me doc](https://docs.google.com/document/d/1zyQGt7hMgV3iKj8vKlPMgS1ese2L3-ACGZixJAT0re0/edit?tab=t.0).
 
