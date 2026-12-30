@@ -12,4 +12,6 @@ I live in Brooklyn, I’m [vegan](https://setharielgreen.com/blog/i-m-an-ethical
 
 I climb, run, and see a lot of movies at Nitehawk.
 
+I play cello and guitar and sometimes sing with friends. I generally [reread the Lord of the Rings](/blog/the-pleasure-of-the-appendices-of-the-lord-of-the-rings/) every year.
+
 I am on the dating market! Here is my [date me doc](https://docs.google.com/document/d/1zyQGt7hMgV3iKj8vKlPMgS1ese2L3-ACGZixJAT0re0/edit?tab=t.0).
