@@ -50,7 +50,7 @@ B.A. in Political Science with High Honors, Swarthmore College (2010)
 
 # Seth Ariel Green
 
-## Research Scientist, Humane and Sustainable Food Lab, Stanford University
+## Research Scientist, Humane and Sustainable Food Lab, Stanford
 
 ### Biography
 
