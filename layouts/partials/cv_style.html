@@ -11,6 +11,9 @@
   .cv .article-content a, .cv a { border-bottom-width: 2px; box-shadow: none; }
   .cv-card { background: #f5f5f5; border-radius: 10px; padding: 20px 24px; margin-top: 24px; }
   .cv-card h3, .cv-panel h3 { margin-top: 0; }
+  /* even padding inside the gray boxes, and some air between a list and the line after it */
+  .cv-card > :last-child, .cv-panel > div > :last-child { margin-bottom: 0; }
+  .cv ul + p { margin-top: 14px; }
   .cv-panel { background: #f5f5f5; border-radius: 10px; padding: 32px 36px; margin-top: 44px;
               display: grid; grid-template-columns: 1fr 1fr; gap: 0 50px; }
   .cv dl { display: grid; grid-template-columns: 125px minmax(0, 1fr); gap: 8px 12px; margin: 0; }
