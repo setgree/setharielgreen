@@ -5,7 +5,13 @@
   .home-text { display: flex; flex-direction: column; justify-content: space-between; margin: -8px 0 0; }
   .article-content .home-text p { margin: 0; }
   .home img { display: block; width: 100%; height: auto; border-radius: 6px; }
-  @media (max-width: 800px) {
+  /* half-screen windows: still side by side, with smaller type */
+  @media (max-width: 860px) {
+    .content { font-size: 16px; line-height: 1.6; }
+    .home { grid-template-columns: minmax(0, 1fr) 50%; gap: 28px; }
+    .home-text { margin-top: -5px; }
+  }
+  @media (max-width: 660px) {
     .home { grid-template-columns: minmax(0, 1fr); gap: 28px; }
     .home-text { gap: 18px; margin: 0; }
     .home-photos { order: -1; max-width: 400px; }
