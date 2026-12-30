@@ -114,4 +114,4 @@ I previously worked on meta-analyses about [preventing sexual violence](https://
 </div>
 </div>
 
-<p style="margin-top: 32px;"><a href="/">Show me a fun bio</a></p>
+<p style="margin-top: 32px;">Here is my <a href="/">regular homepage</a>.</p>
