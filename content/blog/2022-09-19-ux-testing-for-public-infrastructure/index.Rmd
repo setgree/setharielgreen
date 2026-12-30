@@ -11,7 +11,7 @@ An article in the _Wall Street Journal_ documents [LaGuardia Airport's remarkabl
 
 > It’s no longer appalling. It’s actually nice. In fact, when a panel of judges recently named the world’s best new airport building, the prestigious honor went to Terminal B.
 
-The design team ran some "clever experiments" to see if things worked as intended: 
+The design team ran some "clever experiments" to see if things worked like intended: 
 
 > One was a live trial in which hundreds of friends and relatives came to a concourse of Terminal B right before it opened in 2018. They were handed tickets for phantom flights and given instructions—grab a coffee before heading to Gate 29, say—as the ORAT experts observed their behavior and studied their feedback. When they realized that certain signage was too subtle and the loudspeakers sounded different in a bustling environment, they added splashes of color and tweaked the volume so that real passengers wouldn’t get lost. 
 
@@ -23,9 +23,9 @@ In tech, this is called [User Experience (UX) research](https://www.edx.org/cour
 
 A lot of public infrastructure seems to neglect this kind of work. When I was leaving the Amsterdam airport this summer, I expected a big, obvious sign saying 'TRAINS TO CITY THIS WAY.' But the signs were small and easy to miss, and more importantly, they named the final station the train was going to, which is meaningful to people who already know where they're going rather than newcomers.
 
-Likewise, when I board the [3 train](https://en.wikipedia.org/wiki/3_(New_York_City_Subway_service)) to New Lots Avenue in Manhattan, I know it's going to Brooklyn because I ride it a lot. But I've ridden the subway in the wrong direction many times because their stated endpoints didn't give me the [context I needed](https://marginalrevolution.com/marginalrevolution/2022/02/context-is-that-which-is-scarce-2.html).
+Likewise, when I board the [3 train](https://en.wikipedia.org/wiki/3_(New_York_City_Subway_service)) to New Lots Avenue in Manhattan, I know it's going to Brooklyn because I ride it a lot. But I've ridden the subway the wrong direction many times because their stated endpoints didn't give me the [context I needed](https://marginalrevolution.com/marginalrevolution/2022/02/context-is-that-which-is-scarce-2.html).
 
-Some stations have maps, but needing a guide is a kind of UX failure. Good user experience looks like a child picking up a video game controller for the first time and immediately figuring out how to play. Bad UX looks like tourists puzzling over a map in a loud, chaotic environment. 
+Some stations have maps, but needing a guide is a kind of UX failure. Good user experience looks like a child picking up a video game controller for the first time and immediately figuring out how to play. Bad UX looks like tourists' puzzling over a map in a loud, chaotic environment. 
 
 That's why it's refreshing to read that LaGuardia took user journeys seriously in the design process. 
  
