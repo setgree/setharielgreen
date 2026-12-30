@@ -63,12 +63,12 @@ I write [Regression to the Meat](https://regressiontothemeat.substack.com), a ne
 
 I previously worked on meta-analyses about [preventing sexual violence](https://doi.org/10.1177/15291006231221978) and [intergroup contact](https://doi.org/10.1017/bpp.2018.25).
 
-<p><a class="bio-switch" href="/fun/">Switch to the fun bio</a></p>
+<p><a class="bio-switch" href="/fun/">Switch to a fun bio</a>.</p>
 
 </div>
 <div class="bio-fun">
 {{< funbio >}}
-<p><a class="bio-switch" href="/">Switch to the professional bio</a></p>
+<p><a class="bio-switch" href="/">Switch to a professional bio</a>.</p>
 </div>
 </div>
 
@@ -91,7 +91,7 @@ I previously worked on meta-analyses about [preventing sexual violence](https://
 -   [Preventing Sexual Violence: A Behavioral Problem Without a Behaviorally Informed Solution](https://doi.org/10.1177/15291006231221978), with Roni Porat, Ana Gantman, John-Henry Pezzuto, and Elizabeth Levy Paluck (2024). *Psychological Science in the Public Interest*.
 -   [The contact hypothesis re-evaluated](https://doi.org/10.1017/bpp.2018.25), with Elizabeth Levy Paluck and Donald P. Green (2019). *Behavioural Public Policy*.
 
-See my [portfolio](/portfolio/) for the full list.
+See my [portfolio](/portfolio/) for a full list.
 
 </div>
 </div>
