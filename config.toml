@@ -38,7 +38,7 @@ enableGitInfo = true
 
 
 [params]
-    description = "I am Seth Ariel Green and here you'll find some stuff I wrote"
+    description = "Seth Ariel Green is a research scientist at Stanford's Humane and Sustainable Food Lab."
 
     # options for highlight.js (version, additional languages, and theme)
     highlightjsVersion = "9.12.0"

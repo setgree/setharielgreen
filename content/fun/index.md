@@ -1,5 +1,5 @@
 ---
-title: "Fun Seth"
+title: "Seth Ariel Green"
 build:
   list: never
 ---
