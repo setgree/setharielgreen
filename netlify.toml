@@ -25,3 +25,18 @@ status = 301
 from = "/dateme"
 to = "https://docs.google.com/document/d/1zyQGt7hMgV3iKj8vKlPMgS1ese2L3-ACGZixJAT0re0/edit"
 status = 301
+
+[[redirects]]
+from = "/fun-seth"
+to = "/fun/"
+status = 301
+
+[[redirects]]
+from = "/funseth"
+to = "/fun/"
+status = 301
+
+[[redirects]]
+from = "/professional"
+to = "/"
+status = 301
