@@ -23,7 +23,7 @@
 
 Hi I’m Seth!
 
-I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/). In February 2027, I will join the [animal welfare cohort](https://ambitiousimpact.substack.com/p/aims-first-ever-dedicated-animal) at [Ambitious Impact](https://www.ambitiousimpact.com/) (AIM).
+I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/). I am soon to join the [animal welfare cohort](https://ambitiousimpact.substack.com/p/aims-first-ever-dedicated-animal) at [Ambitious Impact](https://www.ambitiousimpact.com/) (AIM).
 
 I live in Brooklyn, I’m [vegan](https://setharielgreen.com/blog/i-m-an-ethical-vegan-and-not-the-fun-kind/), and I [thru-hiked the AT](https://journeys.appalachiantrail.org/issue/spring-summer-2022/traveling-north/) in 2021.
 
