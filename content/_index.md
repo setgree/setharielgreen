@@ -57,7 +57,7 @@ B.A. in Political Science with High Honors, Swarthmore College (2010)
 <div class="bios">
 <div class="bio-pro">
 
-I study strategies to reduce consumption of factory farmed animal products and increase consumption of ethical alternatives. I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/) at Stanford and am soon to join the [animal welfare cohort](https://ambitiousimpact.substack.com/p/aims-first-ever-dedicated-animal) of the [Charity Entrepreneurship Incubation Program](https://www.ambitiousimpact.com/incubation-program) at [Ambitious Impact](https://www.ambitiousimpact.com/) (AIM).
+I study strategies to reduce consumption of factory-farmed animal products and increase consumption of ethical alternatives. I am a research scientist at the [Humane and Sustainable Food Lab](https://www.foodlabstanford.com/) at Stanford and am soon to join the [animal welfare cohort](https://ambitiousimpact.substack.com/p/aims-first-ever-dedicated-animal) of the [Charity Entrepreneurship Incubation Program](https://www.ambitiousimpact.com/incubation-program) at [Ambitious Impact](https://www.ambitiousimpact.com/) (AIM).
 
 I write [Regression to the Meat](https://regressiontothemeat.substack.com), a newsletter about research to reduce meat consumption, which is supported by a [Living Literature Review grant](https://coefficientgiving.org/funds/abundance-and-growth/living-literature-reviews/) from Coefficient Giving.
 
@@ -114,6 +114,7 @@ See my [portfolio](/portfolio/) for a full list.
 ### Featured in
 
 -   *The Vegan Report*, [The Future of Animal Advocacy](https://podcasts.apple.com/us/podcast/the-future-of-animal-advocacy-cage-free-meat-free-ai-plf-more/id1696354695?i=1000806340930) (December 2026)
+-   *Vox*, [Where did all the vegan restaurants go?](https://www.vox.com/the-highlight/503739/vegan-restaurants-closing-animal-rights) (September 2026)
 -   *Psychology Today*, [Is It Harder to Cut Back on Meat Than to Quit Smoking?](https://www.psychologytoday.com/us/blog/animals-and-us/202603/is-it-harder-to-cut-back-on-meat-than-to-quit-smoking) (March 2026)
 -   *How I Learned to Love Shrimp*, [Why reducing meat consumption is hard and what actually works](https://www.buzzsprout.com/2122817/episodes/18730635) (February 2026)
 -   *Vox*, [Is it even possible to convince people to stop eating meat?](https://www.vox.com/future-perfect/417717/meat-reduction-vegetarian-research) (June 2025)

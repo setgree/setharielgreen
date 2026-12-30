@@ -1,5 +1,5 @@
 ---
-title: My talk on 'Nudges, Norms, and Persuasion Approaches to Reducing Consumption
+title: My talk on 'Nudges, Norms, and Persuasion Approaches to Reducing Consumption'
   of Meat and Animal Products'
 author: Seth Green
 date: '2024-06-10'
