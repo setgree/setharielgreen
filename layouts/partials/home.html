@@ -1,0 +1,33 @@
+{{/* the homepage and /fun are the same page; "fun" says which bio and photo show first */}}
+{{ partial "header.html" .page }}
+
+{{ partial "cv_style.html" .page }}
+
+<style>
+  .cv .bio-fun, .cv.fun .bio-pro { display: none; }
+  .cv.fun .bio-fun { display: block; }
+</style>
+
+<main class="content" role="main">
+  <article class="article cv{{ if .fun }} fun{{ end }}">
+    <div class="article-content">
+      {{ site.Home.Content }}
+    </div>
+  </article>
+</main>
+
+<script>
+  // swap bios in place; without javascript the links just load the other page
+  document.querySelectorAll('.bio-switch').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      var fun = document.querySelector('.cv').classList.toggle('fun');
+      history.replaceState(null, '', link.getAttribute('href'));
+      // keyboard users keep their place; mouse clicks skip this so the link isn't highlighted
+      if (e.detail === 0) document.querySelector((fun ? '.bio-fun' : '.bio-pro') + ' .bio-switch').focus({ preventScroll: true });
+    });
+  });
+</script>
+
+{{ partial "footer.html" .page }}
