@@ -22,9 +22,13 @@ title: "Portfolio"
 </div>
 <div>
 
-### Working papers & preprints
+### Working papers, preprints, & forthcoming
 
 -   [No evidence of rebound effects or reactance after a meat-free buffet lunch](/papers/rebound.pdf) | [Replication Package](https://github.com/setgree/veg-rebound) | with Natalia Lawrence, Ella Myers, and Cassandra Lowe (2026). *PsyArXiv* preprint.
+
+-   [New alternatives, same orders: modern alternative proteins did not replace meat purchases in restaurants](https://doi.org/10.31235/osf.io/tpyk9_v1) | [Replication Package](https://github.com/hsflabstanford/restaurant-sales) | with Jared Winslow, Jacob Peacock, Jayisha Dhargawe, Hailey Sherman, and Maya Mathur (2026). *SocArXiv* preprint.
+
+-   Effective altruism and the psychology of animal product consumption (forthcoming). In M. Stel, J. Piazza, S. Loughnan, & K. Dhont (Eds.), *Handbook on the Psychology of Animal Product Consumption*. Edward Elgar.
 
 -   [Five Observations on Five Years of Contact Hypothesis Research](/papers/five-observations.pdf) (2024). *SocArXiv* preprint.
 
